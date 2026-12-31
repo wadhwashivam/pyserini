@@ -688,3 +688,4 @@ If you have any questions, look at previous pull requests for examples.
 + Results reproduced by [@Juliahoyyy](https://github.com/Juliahoyyy) on 2026-12-11 (commit [`c8dd118`](https://github.com/castorini/pyserini/commit/c8dd11886772f681c35c5b22a04a4e094178702b))
 + Results reproduced by [@Dgupta3321](https://github.com/Dgupta3321) on 2026-12-12 (commit [`319c3fd`](https://github.com/castorini/pyserini/commit/319c3fd15d6916c0c313dbbbe404367f4584abdc))
 + Results reproduced by [@parsa-ghofrani](https://github.com/parsa-ghofrani) on 2026-12-14 (commit [`319c3fd`](https://github.com/castorini/pyserini/commit/319c3fd15d6916c0c313dbbbe404367f4584abdc))
++ Results reproduced by [@wadhwashivam](https://github.com/wadhwashivam) on 2026-12-31 (commit [`2745d9f`](https://github.com/castorini/pyserini/commit/2745d9f5c6a6c9c8af7a035a1b246aadba05e552))
